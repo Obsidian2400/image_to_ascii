@@ -55,7 +55,7 @@ cd image_to_ascii
 ```bash
 pip install -r requirements.txt
 ```
-3. Add your image
+3. Add your image: 
 Place the image you want to convert inside the project directory.
 
 4. Run the script
