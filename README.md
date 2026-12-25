@@ -47,9 +47,9 @@ Whether you're converting photographs, digital artwork, wallpapers, or illustrat
       <strong>Default</strong>
     </td>
     <td align="center">
-      <img src="preview2.png" width="100%">
+      <img src="preview1.png" width="100%">
       <br>
-      <strong>Contrast 0.1</strong>
+      <strong>Contrast 0.8 Brightness 2</strong>
     </td>
   </tr>
 </table>
