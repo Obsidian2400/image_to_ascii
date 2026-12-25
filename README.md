@@ -34,12 +34,25 @@ Whether you're converting photographs, digital artwork, wallpapers, or illustrat
 ## Preview
 
 
-<p align="center">
-  <img src="preview.png" alt="Image to ASCII Preview" width="850">
-  <br>
-  <em>Image converted into colored ASCII art directly in the terminal.</em>
-</p>
-
+<table>
+  <tr>
+    <td align="center">
+      <img src="image.webp" width="100%">
+      <br>
+      <strong>Main image</strong>
+    </td>
+    <td align="center">
+      <img src="preview.png" width="100%">
+      <br>
+      <strong>Default</strong>
+    </td>
+    <td align="center">
+      <img src="preview2.png" width="100%">
+      <br>
+      <strong>Contrast 0.1</strong>
+    </td>
+  </tr>
+</table>
 
 ## Installation & Setup
 
